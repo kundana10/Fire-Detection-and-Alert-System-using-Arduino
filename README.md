@@ -38,8 +38,7 @@ void loop() {
 
   delay(500);
 }
+![1000257467](https://github.com/user-attachments/assets/3460ef6e-6871-419a-9540-cad34e2beea5)
+![1000257478](https://github.com/user-attachments/assets/d16c91d5-a724-41d3-89de-a4d1bfe4a951)
+![1000257478](https://github.com/user-attachments/assets/f3c42ee9-7334-4fcd-9f33-f4ec162fa030)
 
-Uploading 1000257468.mp4…
-
-![1000257467](https://github.com/user-attachments/assets/c588f089-6961-4ed5-904d-5135d0bf7ab8)
-![1000257467](https://github.com/user-attachments/assets/17fd0a70-b01f-4104-80ae-bb111d259605)
